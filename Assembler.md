@@ -1,4 +1,4 @@
-Assembly is  is the programming language used in Core War. It is executed by a virtual machine.
+Assembly is the programming language used in Core War.
 
 ### Assembler:
 
