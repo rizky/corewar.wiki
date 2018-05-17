@@ -6,9 +6,6 @@
   <tr><td colspan="3"><img width="562" alt="screen shot 2018-05-17 at 9 17 00 pm" src="https://user-images.githubusercontent.com/6814254/40198774-ad659092-5a17-11e8-8608-c0de0d4282c1.png">
 </td></tr>
 </table>
-
----
-
 <table>
   <tr><td>ld</td><td width="50%" align="center">Load</td><td>0x02</td></tr>
   <tr><td colspan="2">Parameter: S (ID | D4), D (RG)</td><td>Duration: 5 </td></tr>
