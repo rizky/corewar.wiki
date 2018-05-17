@@ -1,5 +1,3 @@
-Corewar, a programming game in which two or more battle programs compete for control of a virtual computer. These battle programs are written in an abstract assembly language
-
 <table>
   <tr><td>Live</td><td width="50%" align="center">Live</td><td>0x01</td></tr>
   <tr><td colspan="2">Usage: live S(D4)</td><td>Duration: 10 </td></tr>
