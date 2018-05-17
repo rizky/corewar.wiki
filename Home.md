@@ -11,6 +11,7 @@ We explored the design of a VM (with the relevant instructions, records, etc.) a
 ## Navigations
 * [Home](https://github.com/rizkyario/42-corewar/wiki)
 * [Assembler](https://github.com/rizkyario/42-corewar/wiki/Assembler)
+  * [Binary Structure](https://github.com/rizkyario/42-corewar/wiki/Binary-Structure)
 * [Virtual Machine](https://github.com/rizkyario/42-corewar/wiki/Virtual-Machine)
   * [Corewar Operations](https://github.com/rizkyario/42-corewar/wiki/Corewar-Operations)
 * [Unit-Tests](https://github.com/rizkyario/42-corewar/wiki/Unit-Tests)
