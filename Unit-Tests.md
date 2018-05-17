@@ -22,7 +22,6 @@ or
 
 ```
 curl --silent "https://api.github.com/repos/rizkyario/42-corewar/releases/latest" | grep '"tarball_url":' | sed -E 's/.*"([^"]+)".*/\1/' | xargs curl -L | tar zx
-
 ```
 
 ## Instruction
