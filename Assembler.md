@@ -1,4 +1,4 @@
-Assembly is the programming language used in Core War.
+Assembly is the programming language used in Core War, the assembly codes will be contained in a file with .s extension. The assembler then will compile the file in to binary with extension.cor
 
 ### Assembler:
 
