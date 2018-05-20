@@ -15,3 +15,13 @@
 </td>
 </tr>
 </table>
+<table>
+  <tr><td>st</td><td width="50%" align="center">Store</td><td>0x03</td></tr>
+  <tr><td colspan="2">Parameter: S (RG), D (RG | ID)</td><td>Duration: 25 </td></tr>
+  <tr><td>OCP: Yes</td><td>% IDX_MOD: Yes</td><td>Modify Carry: No</td></tr>
+  <tr><td colspan="3">This operation store value to memory!</td></tr>
+  <tr><td colspan="3"><img width="633" alt="screen shot 2018-05-20 at 7 15 06 pm]" src="https://user-images.githubusercontent.com/6814254/40281476-aa9c3576-5c62-11e8-84b7-5b4d270ceebd.png">
+</td>
+</td>
+</tr>
+</table>
