@@ -3,5 +3,5 @@
   * [Binary Structure](https://github.com/rizkyario/42-corewar/wiki/Binary-Structure)
 * [Virtual Machine](https://github.com/rizkyario/42-corewar/wiki/Virtual-Machine)
   * [Operations](https://github.com/rizkyario/42-corewar/wiki/Corewar-Operations)
-  * [Verbose](https://github.com/rizkyario/42-corewar/wiki/Corewar-Verbose)
+  * [Verbose Option](https://github.com/rizkyario/42-corewar/wiki/Corewar-Verbose)
 * [Unit-Tests](https://github.com/rizkyario/42-corewar/wiki/Unit-Tests)
